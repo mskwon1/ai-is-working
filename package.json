@@ -1,0 +1,45 @@
+{
+  "name": "ai-is-working",
+  "version": "0.3.0",
+  "description": "A fake AI coding agent CLI for fun. Pretends to autonomously analyze your codebase — never modifies files.",
+  "type": "module",
+  "bin": {
+    "ai-is-working": "./bin/pretend-agent.js"
+  },
+  "scripts": {
+    "start": "node ./bin/pretend-agent.js"
+  },
+  "keywords": [
+    "cli",
+    "fake",
+    "ai",
+    "agent",
+    "prank",
+    "demo",
+    "fun",
+    "terminal"
+  ],
+  "author": "mskwon1 <mageeeeek@gmail.com>",
+  "license": "MIT",
+  "homepage": "https://github.com/mskwon1/ai-is-working#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mskwon1/ai-is-working.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mskwon1/ai-is-working/issues"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "boxen": "^8.0.1",
+    "chalk": "^5.3.0",
+    "cli-progress": "^3.12.0",
+    "gradient-string": "^2.0.2",
+    "inquirer": "^9.2.23",
+    "ora": "^8.0.1"
+  }
+}
